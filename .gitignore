@@ -11,6 +11,9 @@ make_figures.py
 format_three_line_tables.py
 verify_refs.py
 
+# Submission materials (title page, cover letter) and their generators
+submission/
+
 # Python / Julia transient artifacts
 __pycache__/
 *.pyc
