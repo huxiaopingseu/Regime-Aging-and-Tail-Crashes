@@ -1,0 +1,17 @@
+# Manuscript source and compiled output (not part of the data/code release)
+manuscript.md
+manuscript.docx
+~$*
+
+# Chinese working note (drafting only)
+半马尔可夫调制*.md
+
+# Paper-generation and formatting scripts (produce the manuscript artifacts)
+make_figures.py
+format_three_line_tables.py
+verify_refs.py
+
+# Python / Julia transient artifacts
+__pycache__/
+*.pyc
+.DS_Store
